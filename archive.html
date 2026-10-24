@@ -1,0 +1,19 @@
+---
+title: Blog Archive
+layout: default
+---
+{%- assign posts = site.posts | where_exp: "p", "p.draft != true" -%}
+
+<div class="page">
+  <header class="cat-head archive-head">
+    <p class="kicker">Archive</p>
+    <h1 class="cat-title">{{ page.title | escape }}</h1>
+    <p class="cat-lead">All {{ posts | size }} {% if posts.size == 1 %}article{% else %}articles{% endif %}, newest first.</p>
+  </header>
+
+  <ol class="entries post-list">
+    {%- for post in posts -%}
+      {%- include post-entry.html post=post eager=forloop.first -%}
+    {%- endfor -%}
+  </ol>
+</div>

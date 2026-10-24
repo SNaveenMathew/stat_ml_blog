@@ -1,0 +1,24 @@
+{%- comment -%}
+  One topic card on the landing page.
+  Params: cat (category page), count (number of articles), latest (date of the newest article), eager.
+  Front matter used from the category page: image (still, 8:5),
+  description (short summary of the topic).
+{%- endcomment -%}
+<li class="entry entry--topic">
+  {%- if include.cat.image %}
+  <div class="entry-media">
+    <img src="{{ include.cat.image | relative_url }}" width="800" height="500" alt=""{% if include.eager %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}>
+  </div>
+  {%- else %}
+  <div class="entry-media entry-media--empty" aria-hidden="true"></div>
+  {%- endif %}
+
+  <div class="entry-body">
+    <p class="entry-meta">
+      <span>{{ include.count }} {% if include.count == 1 %}article{% else %}articles{% endif %}</span>
+      <span>Newest {{ include.latest | date: "%b %-d, %Y" }}</span>
+    </p>
+    <h2 class="entry-title"><a href="{{ include.cat.url | relative_url }}">{{ include.cat.title | escape }}</a></h2>
+    <p class="entry-summary">{{ include.cat.description | escape }}</p>
+  </div>
+</li>

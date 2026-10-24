@@ -1,0 +1,38 @@
+title: Machine/Deep Learning Blog
+author: Naveen Sathiyanathan
+description: A place for documenting my experiences and experiments on the theory and practice of machine/deep learning
+
+# GitHub repository used for comments
+comments_repo: SNaveenMathew/stat_ml_blog
+
+twitter_username: SNaveenMat
+github_username: SNaveenMathew
+linkedin_username: SNaveenMathew
+
+header_pages:
+  - archive.html
+
+kramdown:
+  syntax_highlighter_opts:
+    disable: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+      type: post
+    values:
+      math: true
+
+future: false
+
+# Turn off the default GitHub Pages theme (jekyll-theme-primer).
+# It adds its own assets/css/style.css, which this site does not use.
+theme: null
+
+exclude:
+  - scripts

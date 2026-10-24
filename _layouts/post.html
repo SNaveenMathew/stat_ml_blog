@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{%- assign words = content | number_of_words -%}
+{%- assign minutes = words | plus: 219 | divided_by: 220 -%}
+{%- assign author = page.author | default: site.author -%}
+{%- comment -%} Lazy-load figures so long posts with big screenshots don't block the first read. {%- endcomment -%}
+{%- assign body = content | replace: "<img ", '<img loading="lazy" decoding="async" ' -%}
+
+<article class="article h-entry" itemscope itemtype="https://schema.org/BlogPosting">
+
+  <header class="article-header">
+    <h1 class="article-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="article-meta">
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {{ page.date | date: "%b %-d, %Y" }}
+      </time>
+      <span>{{ minutes }} min read</span>
+      {%- if author %}
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ author }}</span></span>
+      {%- endif %}
+    </p>
+  </header>
+
+  <div class="article-body e-content" itemprop="articleBody">
+    {%- if page.draft == true %}
+    <div class="message">DRAFT - This blog post is <strong>under construction</strong>.</div>
+    {%- endif %}
+    {% include anchor_headings.html html=body h_min=2 anchorClass="anchor-link" anchorBody="#" anchorAttrs='aria-label="Link to this section"' %}
+    {% include sharelinks.html %}
+    {% include navlinks.html %}
+  </div>
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>
+
+{% if site.comments_repo %}
+  {% include comments.html %}
+{% endif %}

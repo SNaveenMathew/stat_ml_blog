@@ -1,0 +1,82 @@
+---
+layout: default
+---
+{%- assign posts = site.posts | where_exp: "p", "p.draft != true" -%}
+{%- assign intro = content | strip -%}
+{%- assign featured = posts.first -%}
+{%- if featured -%}
+  {%- assign f_words = featured.content | number_of_words -%}
+  {%- assign f_minutes = f_words | plus: 219 | divided_by: 220 -%}
+  {%- if featured.description -%}
+    {%- assign f_summary = featured.description -%}
+  {%- else -%}
+    {%- assign f_summary = featured.excerpt | strip_html | strip_newlines | truncatewords: 32 -%}
+  {%- endif -%}
+{%- endif -%}
+
+<div class="page">
+  <header class="masthead">
+    <p class="kicker">Notes on machine learning and statistics</p>
+    <h1 class="masthead-title">{{ site.title | escape }}</h1>
+    <p class="masthead-lead">{{ site.description | escape }}</p>
+    {%- if intro != "" %}
+    <div class="masthead-intro">{{ content }}</div>
+    {%- endif %}
+  </header>
+
+  {%- if featured %}
+  <section class="featured{% unless featured.image %} featured--no-media{% endunless %}" aria-label="Featured article">
+    {%- if featured.image %}
+    <a class="featured-media" href="{{ featured.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ featured.image | relative_url }}" width="800" height="500" alt="" fetchpriority="high">
+    </a>
+    {%- endif %}
+    <div class="featured-body">
+      <p class="kicker">Featured article · {{ f_minutes }} min read</p>
+      <h2 class="featured-title"><a href="{{ featured.url | relative_url }}">{{ featured.title | escape }}</a></h2>
+      <p class="featured-summary">{{ f_summary | escape }}</p>
+      <a class="button" href="{{ featured.url | relative_url }}">Read the article <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  {%- endif %}
+
+  <section class="section" aria-labelledby="topics-title">
+    <div class="section-head">
+      <h2 id="topics-title">Browse by topic</h2>
+      <p>Five series that build each idea from the ground up.</p>
+    </div>
+    <ol class="entries topic-grid">
+      {%- comment -%}
+        One card per topic. The loop walks the posts newest first, so each topic
+        appears at the position of its most recent article.
+      {%- endcomment -%}
+      {%- assign seen = "|" -%}
+      {%- for post in posts -%}
+        {%- assign topic = post.topic -%}
+        {%- if topic and topic != "" -%}
+          {%- capture key -%}|{{ topic }}|{%- endcapture -%}
+          {%- unless seen contains key -%}
+            {%- assign cat = site.pages | where: "topic", topic | first -%}
+            {%- if cat -%}
+              {%- assign cat_posts = posts | where: "topic", topic -%}
+              {%- include category-entry.html cat=cat count=cat_posts.size latest=post.date eager=forloop.first -%}
+            {%- endif -%}
+            {%- assign seen = seen | append: key -%}
+          {%- endunless -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="latest-title">
+    <div class="section-head">
+      <h2 id="latest-title">Latest articles</h2>
+      <a class="all-link" href="{{ '/archive.html' | relative_url }}">Browse all {{ posts.size }} articles →</a>
+    </div>
+    <ol class="entries post-list">
+      {%- for post in posts offset: 1 limit: 6 -%}
+        {%- include post-entry.html post=post eager=forloop.first -%}
+      {%- endfor -%}
+    </ol>
+  </section>
+</div>

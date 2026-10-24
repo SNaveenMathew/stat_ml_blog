@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- assign posts = site.posts | where: "topic", page.topic | where_exp: "p", "p.draft != true" -%}
+{%- assign intro = content | strip -%}
+
+<div class="page">
+  <header class="cat-head">
+    <p class="kicker"><a href="{{ '/' | relative_url }}">All topics</a></p>
+    <h1 class="cat-title">{{ page.title | escape }}</h1>
+    {%- if page.description %}
+    <p class="cat-lead">{{ page.description | escape }}</p>
+    {%- endif %}
+    {%- if page.image %}
+    <div class="cat-banner">
+      <img src="{{ page.image | relative_url }}" width="1200" height="500" alt="" loading="lazy" decoding="async">
+    </div>
+    {%- endif %}
+    {%- if intro != "" %}
+    <div class="cat-status">
+      <h2 class="cat-status-title">Current state</h2>
+      {{ content }}
+    </div>
+    {%- endif %}
+    <p class="cat-meta">{{ posts | size }} {% if posts.size == 1 %}article{% else %}articles{% endif %}, newest first</p>
+  </header>
+
+  <nav class="topic-nav" aria-label="Topics">
+    {%- for p in site.pages -%}
+      {%- if p.layout == "category" -%}
+        <a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | escape }}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  </nav>
+
+  <ol class="entries post-list">
+    {%- for post in posts -%}
+      {%- include post-entry.html post=post eager=forloop.first -%}
+    {%- endfor -%}
+  </ol>
+</div>
