@@ -23,7 +23,6 @@ linkedin_username: SNaveenMathew
 #    twitter: jekyllrb
 
 header_pages:
-  - about.html
   - timeline.html
   - archive.html
 
