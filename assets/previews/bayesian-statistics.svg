@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Bayesian updating: prior, data and posterior distributions">
+  <rect width="800" height="500" fill="#ffffff"/>
+
+  <g font-family="Archivo, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#566472" text-anchor="middle">
+    <text x="140" y="66">Prior</text>
+    <text x="400" y="66">Data</text>
+    <text x="660" y="66">Posterior</text>
+  </g>
+
+  <!-- Prior panel -->
+  <g stroke="#566472" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 50 360 H 230"/>
+    <path d="M 50 360 V 120"/>
+  </g>
+  <path d="M 55 352 C 98 348, 112 166, 140 166 C 168 166, 182 348, 225 352" fill="none" stroke="#5c8fb0" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Arrow: prior + data -->
+  <g stroke="#9aabb8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 252 240 H 280"/>
+    <path d="M 270 228 L 282 240 L 270 252"/>
+  </g>
+
+  <!-- Data / likelihood panel -->
+  <g stroke="#566472" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 300 360 H 480"/>
+    <path d="M 300 360 V 120"/>
+  </g>
+  <path d="M 305 352 C 345 345, 370 152, 400 152 C 430 152, 455 345, 495 352" fill="none" stroke="#b9574a" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#b9574a" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M 366 386 V 398 M 360 392 H 372"/>
+    <path d="M 394 388 V 400 M 388 394 H 400"/>
+    <path d="M 421 386 V 398 M 415 392 H 427"/>
+  </g>
+
+  <!-- Arrow: data + prior -> posterior -->
+  <g stroke="#9aabb8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 512 240 H 540"/>
+    <path d="M 530 228 L 542 240 L 530 252"/>
+  </g>
+
+  <!-- Posterior panel -->
+  <g stroke="#566472" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 560 360 H 740"/>
+    <path d="M 560 360 V 120"/>
+  </g>
+  <path d="M 565 354 C 610 348, 625 136, 650 136 C 675 136, 690 348, 735 354 Z" fill="#0f6e87" fill-opacity="0.14" stroke="none"/>
+  <path d="M 565 354 C 610 348, 625 136, 650 136 C 675 136, 690 348, 735 354" fill="none" stroke="#0f6e87" stroke-width="5" stroke-linecap="round"/>
+
+  <g font-family="Archivo, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#566472" text-anchor="middle">
+    <text x="140" y="432">belief before data</text>
+    <text x="400" y="432">evidence</text>
+    <text x="660" y="432">belief after data</text>
+  </g>
+</svg>
