@@ -26,7 +26,7 @@ Files (in the required order):
 #### Model definition
 
 <figure>
-  <img src="../../../data/NN_design1.jpg">
+  <img src="{{ site.baseurl }}/data/NN_design1.jpg">
   <figcaption>n=2; hidden layer activation: sigmoid, output layer activation: linear</figcaption>
 </figure>
 
@@ -51,12 +51,12 @@ $$(w_1, w_2, W_1, W_2, B_0) = (0.192, 0.396, -549.653, 427.676, 185.346); loss \
 #### Visualizing $y_1, y_2$ vs $x$
 
 <figure>
-  <img src="../../../data/y1_vs_x.jpg">
+  <img src="{{ site.baseurl }}/data/y1_vs_x.jpg">
   <figcaption>$y_1=\sigma(w_1x+b_1)\text{ vs. }x$</figcaption>
 </figure>
 
 <figure>
-  <img src="../../../data/y2_vs_x.jpg">
+  <img src="{{ site.baseurl }}/data/y2_vs_x.jpg">
   <figcaption>$y_2=\sigma(w_2x+b_2)\text{ vs. }x$</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ From the visual representation we can vaguely infer that the model is learning e
 #### $y_1$
 
 <figure>
-  <img src="../../../data/dy1_dx.jpg">
+  <img src="{{ site.baseurl }}/data/dy1_dx.jpg">
   <figcaption>Forward difference $\frac{\partial y_1}{\partial x}$ vs $x$</figcaption>
 </figure>
 
@@ -76,17 +76,17 @@ $\frac{\partial y_1}{\partial x}$ was computed by sorting $x$ and computing the 
 #### $y_2$
 
 <figure>
-  <img src="../../../data/dy2_dx.jpg">
+  <img src="{{ site.baseurl }}/data/dy2_dx.jpg">
   <figcaption>Forward difference $\frac{\partial y_2}{\partial x}$ vs $x$</figcaption>
 </figure>
 
 <figure>
-  <img src="../../../data/d2y2_dx2.jpg">
+  <img src="{{ site.baseurl }}/data/d2y2_dx2.jpg">
   <figcaption>Forward difference $\frac{\partial^2 y_2}{\partial x^2}$ vs $x$</figcaption>
 </figure>
 
 <figure>
-  <img src="../../../data/d2y2_dx2_hist.jpg">
+  <img src="{{ site.baseurl }}/data/d2y2_dx2_hist.jpg">
   <figcaption>Histogram of forward difference $\frac{\partial^2 y_2}{\partial x^2}$ in the range (-0.5, 0.5)</figcaption>
 </figure>
 
@@ -107,7 +107,7 @@ $$y_1=a_1x^2+b_1x+c_1+\epsilon_1$$
 $$a_1 \sim 0.0246, b_1 \sim -0.0625, c_1 \sim 0.0425$$
 
 <figure>
-  <img src="../../../data/y1_vs_x_unconstrained.jpg">
+  <img src="{{ site.baseurl }}/data/y1_vs_x_unconstrained.jpg">
   <figcaption>$y_1$ vs $x$ in the unconstrained model</figcaption>
 </figure>
 
@@ -116,7 +116,7 @@ $$y_2=a_2x^2+b_2x+c_2+\epsilon_2$$
 $$a_2 \sim 0.0190, b_2 \sim 0.0573, c_2 \sim 0.0580$$
 
 <figure>
-  <img src="../../../data/y2_vs_x_unconstrained.jpg">
+  <img src="{{ site.baseurl }}/data/y2_vs_x_unconstrained.jpg">
   <figcaption>$y_2$ vs $x$ in the unconstrained model</figcaption>
 </figure>
 

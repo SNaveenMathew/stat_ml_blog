@@ -28,7 +28,7 @@ We all know the sigmoid function well. It is asymptotic at both extremes — whi
 ### Part 1: the linear term
 
 <figure>
-  <img src="../../../data/sigmoid(x).jpg">
+  <img src="{{ site.baseurl }}/data/sigmoid(x).jpg">
   <figcaption>$\sigma(x) = Sigmoid(x)$ vs $x$ for $x \in (-10, 10)$</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ For a more rigorous proof: Assume $y_1(w_1x)=a_1w_1x+b_1$ is the linear represen
 Alternatively, let us examine the first derivative — if the first derivative is 'almost constant' in a region $S_1$ disjoint from $S_0$, then the original function is 'almost linear' in that region.
 
 <figure>
-  <img src="../../../data/sigmoid'(x).jpg">
+  <img src="{{ site.baseurl }}/data/sigmoid'(x).jpg">
   <figcaption>$\sigma'(x)$ vs $x$ for $x \in (-10, 10)$</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ For a more rigorous proof: Assume $y_2(w_2x)=a_2(w_2x)^2+b_2(w_2x)+c_2$ is the q
 Instead, let us examine the second derivative — if the second derivative is 'almost constant' in a region $S_2$ disjoint from $S_1$ and $S_0$, then the original function is 'almost quadratic' in that region.
 
 <figure>
-  <img src="../../../data/sigmoid''(x).jpg">
+  <img src="{{ site.baseurl }}/data/sigmoid''(x).jpg">
   <figcaption>$\sigma''(x)$ vs $x$ for $x \in (-10, 10)$</figcaption>
 </figure>
 
@@ -61,7 +61,7 @@ From the graph let us choose $\sigma''(x)\ge0.091$ (margin of error ~ 9%, this i
 ### Part 3: the cubic term and other higher order terms
 
 <figure>
-  <img src="../../../data/sigmoid'''(x).jpg">
+  <img src="{{ site.baseurl }}/data/sigmoid'''(x).jpg">
   <figcaption>$\sigma'''(x)$ vs $x$ for $x \in (-10, 10)$</figcaption>
 </figure>
 
@@ -71,19 +71,19 @@ cubic term.
 Similarly, higher order polynomial terms can be manufactured from appropriate regions of the sigmoid curve.
 
 <figure>
-  <img src="../../../data/sigmoidiv(x).jpg">
+  <img src="{{ site.baseurl }}/data/sigmoidiv(x).jpg">
   <figcaption>$\sigma^{iv}(x)$ vs $x$ for $x \in (-10, 10)$</figcaption>
 </figure>
 
 <figure>
-  <img src="../../../data/sigmoidv(x).jpg">
+  <img src="{{ site.baseurl }}/data/sigmoidv(x).jpg">
   <figcaption>$\sigma^{v}(x)$ vs $x$ for $x \in (-10, 10)$</figcaption>
 </figure>
 
 ### Putting things together: a wide single hidden layer neural network
 
 <figure>
-  <img src="../../../data/NN_design1.jpg">
+  <img src="{{ site.baseurl }}/data/NN_design1.jpg">
   <figcaption>Neural network to manufacture an n-th order polynomial</figcaption>
 </figure>
 
@@ -98,7 +98,7 @@ Remember, $x$ was centered and scaled, therefore $w*x$ is bounded. For appropria
 3. $\frac{a_1}{w_1}\frac{a_2}{w_2^2} \sim 0.19*0.0455 = 0.0086 > \frac{a_3}{w_3^3} \sim 0.0058$ [we still haven't figured out how to engineer interaction terms as features, so let's ignore this for now]; $(\frac{a_2}{w_2^2})^2 \sim 0.002 > \frac{a_4}{w_4^4} \sim 0.0008$. Therefore, a deeper network is better for more readily engineering higher order polynomials. This can be attributed to the increase in number of parameters of the network
 
 <figure>
-  <img src="../../../data/NN_design2.jpg">
+  <img src="{{ site.baseurl }}/data/NN_design2.jpg">
   <figcaption>‘Deep’ neural network for higher order polynomials (notice that some biases and weights are fixed/frozen/not updated for ease of interpretation)</figcaption>
 </figure>
 

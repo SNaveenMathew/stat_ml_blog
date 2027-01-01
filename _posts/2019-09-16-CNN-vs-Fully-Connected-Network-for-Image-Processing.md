@@ -64,7 +64,7 @@ Let us assume that the filter is square with $k_x = 1$ and $K(a, b) = 1$. Theref
 #### Required property of sigmoid/tanh
 
 <figure>
-  <img src="../../../data/Sigmoid.jpg">
+  <img src="{{ site.baseurl }}/data/Sigmoid.jpg">
   <figcaption>Sigmoid activation as a function of input. Courtesy: ResearchGate article [1]</figcaption>
 </figure>
 
@@ -79,7 +79,7 @@ Let us assumed that we learnt optimal weights $W_1, b_1$ for a fully-connected n
 Since tanh is a rescaled sigmoid function, it can be argued that the same property applies to tanh. This can also be observed in the plot below:
 
 <figure>
-  <img src="../../../data/tanh.gif">
+  <img src="{{ site.baseurl }}/data/tanh.gif">
   <figcaption>tanh activation as a function of input. Courtesy: Wolfram MathWorld [2]</figcaption>
 </figure>
 

@@ -16,7 +16,7 @@ Let us assume that the engineered variables at a hidden layer of interest as $X$
 ### Importance
 
 <figure>
-  <img src="../../../data/Ridge_collinearity.jpg">
+  <img src="{{ site.baseurl }}/data/Ridge_collinearity.jpg">
   <figcaption>Collinearity problem in linear regression. Image source: https://medium.com/@rrfd/what-is-ridge-regression-applications-in-python-6ed3acbb2aaf</figcaption>
 </figure>
 

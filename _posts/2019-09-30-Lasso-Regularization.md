@@ -106,7 +106,7 @@ $$Loss = ||y-x\beta||_2^2+\lambda |\beta|_1 \tag{Lasso loss}$$
 $$min(Loss) \sim min(||y-x\beta||_2^2);\text{ s.t. }|\beta|_1 \le s; s=f(\lambda) \tag{Dual form of Lasso optimization}$$
 
 <figure>
-  <img src="../../../data/Lasso.jpg">
+  <img src="{{ site.baseurl }}/data/Lasso.jpg">
   <figcaption>Contour plot for lasso. Image credits: https://stats.stackexchange.com/questions/30456/geometric-interpretation-of-penalized-linear-regression</figcaption>
 </figure>
 

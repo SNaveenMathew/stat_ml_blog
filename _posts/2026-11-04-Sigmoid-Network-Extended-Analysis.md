@@ -34,17 +34,17 @@ Each interactive plot varies one pair of parameters over a grid and holds the ot
 The hidden-kernel slice shows a broad, curved basin with steep walls, while the output-weight slice has a particularly narrow valley. The hidden-bias slice is sharply curved as well. These ridges and valleys show that the loss is not a simple convex bowl in these parameter pairs. Since the plots are two-dimensional slices through a seven-dimensional function, they cannot establish global non-convexity on their own or reveal every direction in which loss can change.
 
 <figure>
-  <iframe src="../../../data/loss_surfaces_3d/loss_surface_3d_hidden_kernel_1_vs_hidden_kernel_2.html" title="Interactive loss surface for the two hidden-layer weights" width="100%" height="700" loading="lazy"></iframe>
+  <iframe src="{{ site.baseurl }}/data/loss_surfaces_3d/loss_surface_3d_hidden_kernel_1_vs_hidden_kernel_2.html" title="Interactive loss surface for the two hidden-layer weights" width="100%" height="700" loading="lazy"></iframe>
   <figcaption>Hidden-layer weights: a broad curved basin and steep changes in loss. Rotate either panel to explore the surface.</figcaption>
 </figure>
 
 <figure>
-  <iframe src="../../../data/loss_surfaces_3d/loss_surface_3d_output_weight_1_vs_output_weight_2.html" title="Interactive loss surface for the two output weights" width="100%" height="700" loading="lazy"></iframe>
+  <iframe src="{{ site.baseurl }}/data/loss_surfaces_3d/loss_surface_3d_output_weight_1_vs_output_weight_2.html" title="Interactive loss surface for the two output weights" width="100%" height="700" loading="lazy"></iframe>
   <figcaption>Output weights: a narrow valley illustrates strong sensitivity to their joint values.</figcaption>
 </figure>
 
 <figure>
-  <iframe src="../../../data/loss_surfaces_3d/loss_surface_3d_hidden_bias_1_vs_hidden_bias_2.html" title="Interactive loss surface for the two hidden-layer biases" width="100%" height="700" loading="lazy"></iframe>
+  <iframe src="{{ site.baseurl }}/data/loss_surfaces_3d/loss_surface_3d_hidden_bias_1_vs_hidden_bias_2.html" title="Interactive loss surface for the two hidden-layer biases" width="100%" height="700" loading="lazy"></iframe>
   <figcaption>Hidden-layer biases: changing these parameters moves away from the constrained model's feasible set.</figcaption>
 </figure>
 

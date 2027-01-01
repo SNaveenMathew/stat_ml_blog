@@ -72,7 +72,7 @@ Tokens aren't always words. A token might be a single character (applicable to o
 
 Apart from BPE tokenization, there were a few rule / model based standardization / normalization steps: spell checking, stemming, lemmatization, etc. These are not covered here.
 
-![Byte pair encoding example; reference: https://www.cio.com/article/4156783/understanding-tokenization-and-consumption-in-llms.html](/data/byte-pair-encoding-cover-image.webp)
+![Byte pair encoding example; reference: https://www.cio.com/article/4156783/understanding-tokenization-and-consumption-in-llms.html]({{ site.baseurl }}/data/byte-pair-encoding-cover-image.webp)
 
 ### The representation problem and Bag of Words (BoW)
 

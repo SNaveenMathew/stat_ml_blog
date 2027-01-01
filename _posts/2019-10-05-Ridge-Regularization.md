@@ -38,7 +38,7 @@ $$L(\beta) = ||y-x\beta||_2^2 + \lambda ||\beta||_2^2 \tag{Primal form of ridge 
 $$min(L(\beta)) \sim min(||y-x\beta||_2^2) s.t. ||\beta||_2^2 \le s; s=f(\lambda) \tag{Dual form of ridge optimization (constrained)}$$
 
 <figure>
-  <img src="../../../data/Ridge.jpg">
+  <img src="{{ site.baseurl }}/data/Ridge.jpg">
   <figcaption>Contour plot for ridge. Image credits: https://stats.stackexchange.com/questions/30456/geometric-interpretation-of-penalized-linear-regression</figcaption>
 </figure>
 

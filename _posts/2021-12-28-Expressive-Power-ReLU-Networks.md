@@ -69,26 +69,26 @@ In this section we will discuss how ReLU activation at the hidden layers and lin
 #### Single hidden layer
 
 <figure>
-  <img src="../../../data/single_hidden_layer_NN.jpg">
+  <img src="{{ site.baseurl }}/data/single_hidden_layer_NN.jpg">
   <figcaption>Single hidden layer network with ReLU activation followed by linear activation</figcaption>
 </figure>
 
 Output as a function of the input is $Output=b_0+ReLU(w_1x+b_1)+ReLU(w_2x+b_2)+...+ReLU(w_{i_{max}}x+b_{i_{max}})$. Slope of the 'line' changes at the points $x = (-b_1/w_1), (-b_2/w_2), ..., (-b_{i_{max}}/w_{i_{max}})$ Therefore, these points act as knots. Let's sketch the output as a function of the input for two knots:
 
 <figure>
-  <img src="../../../data/2_knot_ReLU.jpg">
+  <img src="{{ site.baseurl }}/data/2_knot_ReLU.jpg">
   <figcaption>Output vs x for two knots: version 1</figcaption>
 </figure>
 
 The missing piece from a piecewise continuous model is an additional slope for $x$ smaller than the first knot point (first order statistic of $-b/w$). This can be accomplished by forcing a knot at $-\infty$ (extra neuron in the hidden layer with bias constrained at $-\infty$) or by adding a weighted residual connection at the output.
 
 <figure>
-  <img src="../../../data/updated_single_hidden_layer_NN.jpg">
+  <img src="{{ site.baseurl }}/data/updated_single_hidden_layer_NN.jpg">
   <figcaption>(Updated) ReLU neural network</figcaption>
 </figure>
 
 <figure>
-  <img src="../../../data/updated_2_knot_ReLU.jpg">
+  <img src="{{ site.baseurl }}/data/updated_2_knot_ReLU.jpg">
   <figcaption>Output vs x for 'two' knots: version 2</figcaption>
 </figure>
 
