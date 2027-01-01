@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: linear_regression
 date: 2018-06-05 12:00:00 -0500
 image: /data/regressionfit.gif
 ---

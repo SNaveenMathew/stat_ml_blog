@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: neural_network_theory
 date: 2019-12-28 12:00:00 -0500
 image: /data/updated_2_knot_ReLU.jpg
 ---

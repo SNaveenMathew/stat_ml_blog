@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: nlp_from_scratch
 title: Basics of Natural Language Processing
 date: 2026-11-17 12:00:00 -0000
 image: /data/byte-pair-encoding-cover-image.webp

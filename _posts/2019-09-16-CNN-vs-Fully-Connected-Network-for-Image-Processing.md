@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: neural_network_theory
 date: 2019-09-16 12:00:00 -0500
 image: /data/Sigmoid.jpg
 ---

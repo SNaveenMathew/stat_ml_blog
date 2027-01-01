@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: bayesian_statistics
 date: 2018-09-17 12:00:00 -0500
 image: /data/2_knot_ReLU.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: regularization
 date: 2019-10-05 12:00:00 -0500
 image: /data/Ridge.jpg
 ---

@@ -1,5 +1,6 @@
 ---
 layout: post
+topic: neural_network_theory
 date: 2021-12-29 12:00:00 -0500
 image: /data/NN_design2.jpg
 ---
