@@ -11,7 +11,7 @@ image: /data/Lasso.jpg
 
 #### Curve fitting — under and over fitting
 
-As discussed in my [previous article]({% post_url 2018-07-06-A-Short-Note-on-Regularization %}), issues with 'curve fitting' occur when the problem is ill-posed. Underfitting is usually not a big problem because we have the option to expand the feature set by acquiring/engineering new features. However, overfitting is not easy to handle.
+As discussed in my [previous article]({{ site.baseurl }}{% post_url 2018-07-06-A-Short-Note-on-Regularization %}), issues with 'curve fitting' occur when the problem is ill-posed. Underfitting is usually not a big problem because we have the option to expand the feature set by acquiring/engineering new features. However, overfitting is not easy to handle.
 
 #### Best subset selection in regression
 

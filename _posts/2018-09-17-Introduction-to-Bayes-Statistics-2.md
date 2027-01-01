@@ -8,7 +8,7 @@ date: 2018-09-17 12:00:00 -0500
 
 ### Introduction
 
-This article is intended to provide more clarity on the differences in approach between frequentist and Bayesian methods. It will introduce the basics of Bayesian statistics that will help in understanding the first article ([Introduction to Bayesian statistics — part 1]({% post_url 2018-07-18-Introduction-to-Bayes-Statistics %})).
+This article is intended to provide more clarity on the differences in approach between frequentist and Bayesian methods. It will introduce the basics of Bayesian statistics that will help in understanding the first article ([Introduction to Bayesian statistics — part 1]({{ site.baseurl }}{% post_url 2018-07-18-Introduction-to-Bayes-Statistics %})).
 
 ### Frequentist Approach
 

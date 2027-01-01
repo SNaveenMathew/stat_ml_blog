@@ -9,7 +9,7 @@ image: /data/NN_design1.jpg
 
 ### Introduction
 
-In the [previous article]({% post_url 2021-12-29-Sigmoid-Network-Theory %}) I discussed a possible way to create polynomial bases (plural of [basis](https://en.wikipedia.org/wiki/Basis_(linear_algebra)) in linear algebra) to approximate a polynomial function using a sigmoid neural network. This article is a practical test of the idea - does the bias constraint work as predicted, and how does it compare with a sigmoid neural network without the bias constraint? We will assume a quadratic true model of the form $y = ax^2+bx+c+\epsilon$; for convenience, $\epsilon=0, c=1, b=2, a=3$.
+In the [previous article]({{ site.baseurl }}{% post_url 2021-12-29-Sigmoid-Network-Theory %}) I discussed a possible way to create polynomial bases (plural of [basis](https://en.wikipedia.org/wiki/Basis_(linear_algebra)) in linear algebra) to approximate a polynomial function using a sigmoid neural network. This article is a practical test of the idea - does the bias constraint work as predicted, and how does it compare with a sigmoid neural network without the bias constraint? We will assume a quadratic true model of the form $y = ax^2+bx+c+\epsilon$; for convenience, $\epsilon=0, c=1, b=2, a=3$.
 
 #### The code
 
