@@ -9,7 +9,7 @@ image: /data/Ridge_collinearity.jpg
 
 ### Introduction
 
-This is a follow-up to my previous amateurish and rather cryptic article — [A short note on regularization](https://snaveenmathew.github.io/stat_ml_blog/2018/07/06/A-Short-Note-on-Regularization.html). The article delivered what it promised, but it is insufficient to answer the questions — what does regularization do and why does it work when the corresponding model without regularization doesn’t? The object of this article is to attempt to answer these questions using linear algebra (normal equations) and statistics (bias-variance tradeoff of estimators).
+This is a follow-up to my previous amateurish and rather cryptic article — [A short note on regularization]({% post_url 2018-07-06-A-Short-Note-on-Regularization %}). The article delivered what it promised, but it is insufficient to answer the questions — what does regularization do and why does it work when the corresponding model without regularization doesn’t? The object of this article is to attempt to answer these questions using linear algebra (normal equations) and statistics (bias-variance tradeoff of estimators).
 
 Let us assume that the engineered variables at a hidden layer of interest as $X$ or $x$, which is a function of the input features $Z$ or $z$. Throughout this article let us assume that intercept in 0 because in a general case the intercept is not shrunk. For simplicity, we will derive the analytical results for linear regression and generalize the results to logistic regression, *assuming the <b>true model is linear</b> in the space of the (engineered) features*.
 
@@ -44,7 +44,7 @@ $$L(\beta)=||y-x\beta||_2^2=(y-x\beta)^T(y-x\beta) \tag{Square loss in terms of 
 
 $$\hat{\beta}^{(MLE)}=argmin_\beta||y-x\beta||_2^2 \tag{ML/OLS estimate of coefficients}$$
 
-Reading: [Equivalence of MLE and OLS in linear regression](https://snaveenmathew.github.io/stat_ml_blog/2019/08/20/Equivalence-of-MLE-and-OLS-in-Linear-Regression.html)
+Reading: [Equivalence of MLE and OLS in linear regression]({% post_url 2019-08-20-Equivalence-of-MLE-and-OLS-in-Linear-Regression %})
 
 #### Analytical Solution
 
@@ -74,7 +74,7 @@ $$\frac{\partial L}{\partial\beta}|_{\hat\beta^{(Ridge)}}=0\implies -2x^T(y-x\ha
 
 ### Understanding the difference
 
-Consider a situation in which the design matrix is not full rank (few situations defined in my previous article: [A short note on regularization](https://snaveenmathew.github.io/stat_ml_blog/2018/07/06/A-Short-Note-on-Regularization.html)). Therefore the covariance matrix is non-invertible. Therefore, the MLE does not exist.
+Consider a situation in which the design matrix is not full rank (few situations defined in my previous article: [A short note on regularization]({% post_url 2018-07-06-A-Short-Note-on-Regularization %})). Therefore the covariance matrix is non-invertible. Therefore, the MLE does not exist.
 
 Under this situation consider two extreme cases: $\lambda=0 \implies \hat\beta^{(Ridge)} = \hat\beta^{(MLE)}$ and $\lambda=\infty \implies \hat\beta^{(Ridge)}=0$. Between these 2 extreme cases, the modified covariance matrix given by $x^Tx+\lambda I$ will become diagonally dominant as $\lambda$ increases. Therefore, it is guaranteed to be invertible. This proves that the ridge estimate always exists (rigorous proof provided in [this](https://stats.stackexchange.com/questions/282654/non-singularity-due-to-inclusion-of-non-zero-lambda-in-ridge-regression) StackExchange article) for non-zero $\lambda$ even if the design matrix is not full rank.
 

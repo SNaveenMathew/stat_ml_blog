@@ -7,7 +7,7 @@ image: /data/NN_design1.jpg
 
 ## Deeper analysis of bias constraints and loss surface of a sigmoid network
 
-In the [sigmoid-network practicum](https://github.com/SNaveenMathew/stat_ml_blog/blob/master/_posts/2022-08-14-Sigmoid-Network-Practicum.md), I compared two small networks trained to approximate $y=3x^2+2x+1$. The bias-constrained network looked more predictable outside the training range, while the unconstrained network followed the training data more closely. I wanted to see what the loss looked like between those two sets of weights.
+In the [sigmoid-network practicum]({% post_url 2022-08-14-Sigmoid-Network-Practicum %}), I compared two small networks trained to approximate $y=3x^2+2x+1$. The bias-constrained network looked more predictable outside the training range, while the unconstrained network followed the training data more closely. I wanted to see what the loss looked like between those two sets of weights.
 
 I generated interactive three-dimensional slices through the loss surface around the stored constrained vector. Each slice varies two parameters and holds the other five at their constrained values. They show how loss changes in selected directions; they do not establish that fixing biases generally improves extrapolation.
 

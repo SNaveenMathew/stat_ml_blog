@@ -15,7 +15,7 @@ Linear regression analysis one of the earliest models used in pattern recognitio
 
 The purpose of linear regression is to study a variable $Y$ as a function of a variable $X$. In simple linear regression there is only 1 independent variable. It is called 'linear' because we represent the estimate of dependent variable $Y$ as a linear function of the independent variable $X$. The general form is: $Y = \beta_0 + \beta_1 X + \epsilon$.
 
-A regression analysis of the form $Y = \beta_0 + \beta_1 X^2 + \epsilon$ is also linear in $X^2$. The coefficients are estimated by minimizing the sum of the squares of residues as show in [this](https://snaveenmathew.github.io/stat_ml_blog/2018/06/05/OLS-Linear-Regression-Hyperplane-of-zero-net-force-and-torque.html) article. The formulation is also called 'ordinary least square' (OLS). There are several restrictions to be satisfied to obtain a well behaved unique solution for the OLS problem. For simplicity, let us assume that the errors are 'well behaved' and the solution converges to a unique point, etc.
+A regression analysis of the form $Y = \beta_0 + \beta_1 X^2 + \epsilon$ is also linear in $X^2$. The coefficients are estimated by minimizing the sum of the squares of residues as show in [this]({% post_url 2018-06-05-OLS-Linear-Regression-Hyperplane-of-zero-net-force-and-torque %}) article. The formulation is also called 'ordinary least square' (OLS). There are several restrictions to be satisfied to obtain a well behaved unique solution for the OLS problem. For simplicity, let us assume that the errors are 'well behaved' and the solution converges to a unique point, etc.
 
 ### Background: ANOVA
 
@@ -33,7 +33,7 @@ Substituting equation $2$ in equation $1$, we get:
 
 $$\sum(Y_i - \bar{Y})^2 = \sum(Y_i - \hat{Y_i})^2 + \sum(\hat{Y_i} - \bar{Y})^2 + 2\sum e_i(\hat{\beta_0} + \hat{\beta_1} X - \bar{Y}) = \sum(Y_i - \hat{Y_i})^2 + \sum(\hat{Y_i} - \bar{Y})^2$$
 
-Notice that the property from equations $1$ and $2$ of [this](https://snaveenmathew.github.io/stat_ml_blog/2018/06/05/OLS-Linear-Regression-Hyperplane-of-zero-net-force-and-torque.html) article on OLS solution was used in the derivation. Effectively, the total sum of squares has been decomposed into sum of squares of two components. We obtain the mean squares by dividing these numbers by the corresponding degrees of freedom. This is the relationship between simple linear regression and ANOVA — recall two factor ANOVA.
+Notice that the property from equations $1$ and $2$ of [this]({% post_url 2018-06-05-OLS-Linear-Regression-Hyperplane-of-zero-net-force-and-torque %}) article on OLS solution was used in the derivation. Effectively, the total sum of squares has been decomposed into sum of squares of two components. We obtain the mean squares by dividing these numbers by the corresponding degrees of freedom. This is the relationship between simple linear regression and ANOVA — recall two factor ANOVA.
 
 ### Model Significance
 

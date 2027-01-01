@@ -9,11 +9,11 @@ image: /data/Ridge.jpg
 
 ### Introduction
 
-As discussed in my previous articles on [regularization](https://snaveenmathew.github.io/stat_ml_blog/2018/07/06/A-Short-Note-on-Regularization.html) and [lasso penalty](https://snaveenmathew.github.io/stat_ml_blog/2019/09/30/Lasso-Regularization.html), regularization can be used to counter overfitting in overparameterized models. Regularization serves as a computationally efficient alternative to best subset selection, but has its disadvantages (Eg: efficiency of the estimator is low). The objective of this article is to introduce the mathematical basis of ridge regression, derive its analytical solution, discuss its geometric interpretation and relate it to SVD for component-wise analysis.
+As discussed in my previous articles on [regularization]({% post_url 2018-07-06-A-Short-Note-on-Regularization %}) and [lasso penalty]({% post_url 2019-09-30-Lasso-Regularization %}), regularization can be used to counter overfitting in overparameterized models. Regularization serves as a computationally efficient alternative to best subset selection, but has its disadvantages (Eg: efficiency of the estimator is low). The objective of this article is to introduce the mathematical basis of ridge regression, derive its analytical solution, discuss its geometric interpretation and relate it to SVD for component-wise analysis.
 
 ### Formulation
 
-Formulation and normal equation form of linear regression can be found in my [previous article](https://snaveenmathew.github.io/stat_ml_blog/2019/09/21/Lasso-Ridge-Regularization.html).
+Formulation and normal equation form of linear regression can be found in my [previous article]({% post_url 2019-09-21-Lasso-Ridge-Regularization %}).
 
 #### Ridge formulation and solution
 

@@ -54,5 +54,5 @@ Maximizing -z is equivalent to minimizing z, therefore $ \hat\alpha, \hat\beta =
 
 ### Additional Resources
 
-1. [Equivalence of ANOVA and linear regression](https://snaveenmathew.github.io/stat_ml_blog/2019/01/11/Simple-Linear-Regression-and-ANOVA.html)
-2. [Simple physics for an intuitive understanding of linear regression](https://snaveenmathew.github.io/stat_ml_blog/2018/06/05/OLS-Linear-Regression-Hyperplane-of-zero-net-force-and-torque.html)
+1. [Equivalence of ANOVA and linear regression]({% post_url 2019-01-11-Simple-Linear-Regression-and-ANOVA %})
+2. [Simple physics for an intuitive understanding of linear regression]({% post_url 2018-06-05-OLS-Linear-Regression-Hyperplane-of-zero-net-force-and-torque %})
