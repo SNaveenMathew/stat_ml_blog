@@ -51,12 +51,13 @@
     resizeTimer = setTimeout(fitMath, 150);
   }
 
-  if (document.querySelector('.article-body')) {
+  if (document.querySelector('.article-body') && window.MathJax) {
+    var mathTries = 0;
     (function startMathFit() {
-      if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
-        MathJax.startup.promise.then(fitMath);
-      } else if (document.readyState !== 'complete') {
-        window.addEventListener('load', startMathFit, { once: true });
+      if (MathJax.startup && MathJax.startup.promise) {
+        MathJax.startup.promise.then(fitMath, fitMath);
+      } else if (mathTries++ < 100) {
+        window.setTimeout(startMathFit, 50);
       }
     })();
     window.addEventListener('resize', queueMathFit);
