@@ -29,5 +29,37 @@
     });
   }
   if (query.addEventListener) query.addEventListener('change', sync);
+
+  // Mark inline MathJax formulas that are wider than their parent so they scroll
+  // inside the article column instead of widening the whole page.
+  function fitMath() {
+    var nodes = document.querySelectorAll('.article-body mjx-container:not([display="true"])');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      el.classList.remove('math-scroll');
+      var parent = el.parentElement;
+      if (!parent) continue;
+      var style = window.getComputedStyle(parent);
+      var avail = parent.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      if (el.getBoundingClientRect().width > avail + 1) el.classList.add('math-scroll');
+    }
+  }
+
+  var resizeTimer;
+  function queueMathFit() {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(fitMath, 150);
+  }
+
+  if (document.querySelector('.article-body')) {
+    (function startMathFit() {
+      if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+        MathJax.startup.promise.then(fitMath);
+      } else if (document.readyState !== 'complete') {
+        window.addEventListener('load', startMathFit, { once: true });
+      }
+    })();
+    window.addEventListener('resize', queueMathFit);
+  }
   sync();
 })();

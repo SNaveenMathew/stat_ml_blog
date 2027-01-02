@@ -614,7 +614,8 @@ a:hover { color: var(--signal-strong); }
 }
 .article-body figcaption:empty { display: none; }
 
-.article-body mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.article-body mjx-container[display="true"] { min-width: 0 !important; overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.article-body mjx-container.math-scroll { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; }
 
 .message {
   margin-bottom: 1.5rem;
